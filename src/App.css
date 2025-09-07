@@ -1,0 +1,207 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%; 
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background: #fafafa;
+  color: #111;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: white;
+  box-shadow: 0 0.1rem 0.3rem rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  font-size: 1rem;
+}
+
+.profile {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: gray;
+  border-radius: 50%;
+}
+.hero {
+  height: 70vh;
+  background: url("/images/building.jpg");
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 0 10%;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+}
+.issues {
+  padding: 4rem 8%;
+  text-align: center;
+}
+
+.issues-title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.issues-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.issue-card {
+  flex: 1 1 18rem; 
+  max-width: 22rem;
+  border: 0.1rem solid #ddd;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  background: #fff;
+  transition: box-shadow 0.3s;
+  text-align: left;
+}
+
+.issue-card:hover {
+  box-shadow: 0 0.4rem 1rem rgba(0,0,0,0.1);
+}
+
+.issue-image {
+  width: 100%;
+  border-radius: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.issue-title {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.issue-description {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.issue-link {
+  color: #2563eb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.issue-link:hover {
+  text-decoration: underline;
+}
+
+.see-more {
+  margin-top: 2rem;
+}
+
+.btn-secondary {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  background: #f1f1f1;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #ddd;
+}
+.footer {
+  background: #111827;
+  color: #ccc;
+  padding: 2rem 8%;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.footer-top h2 {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer-top p {
+  font-size: 0.9rem;
+}
+
+.footer-top ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  font-size: 0.9rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.8rem;
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .issues-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}
